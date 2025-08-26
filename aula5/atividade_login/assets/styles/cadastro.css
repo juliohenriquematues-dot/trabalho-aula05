@@ -1,0 +1,113 @@
+/* Estilização padrão para todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Fundo simples e alinhamento do conteúdo */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+}
+
+/* Container do formulário com estilo original */
+.login-container {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    min-width: 400px;
+    width: 35%;
+    text-align: center;
+}
+
+/* Título do formulário */
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Grupo de input (rótulo + campo) */
+.input-group {
+    margin-bottom: 15px;
+}
+
+/* Estilização dos campos de input */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Estilos específicos para inputs de tipo "color" */
+input[type="color"] {
+    padding: 0;
+    height: 40px;
+}
+
+/* Estilização para o grupo de radio buttons */
+.input-group.animals {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.input-group.animals label {
+    width: auto;
+    margin-right: 10px;
+}
+
+.input-group.animals input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Esconder o campo de quantidade de animais por padrão */
+.animal-details {
+    display: none;
+}
+
+/* Botão de envio com a cor original */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Efeito de hover no botão */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Efeito de clique no botão */
+button:active {
+    background-color: #004494;
+}
+
+/* Estilização de parágrafos */
+p {
+    margin-top: 10px;
+}
+
+/* Estilização de links */
+p a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+/* Efeito de hover nos links */
+p a:hover {
+    text-decoration: underline;
+}

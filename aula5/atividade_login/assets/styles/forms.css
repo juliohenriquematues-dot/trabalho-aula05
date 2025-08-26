@@ -1,0 +1,127 @@
+
+/* Estilização padrão para todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Fundo com tom de azul um pouco mais escuro */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c4d1e2; /* Novo tom de azul */
+}
+
+/* Container do formulário com estilo moderno */
+.contact-container {
+    background: rgb(0, 174, 255);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+/* Título do formulário */
+h2 {
+    margin-bottom: 10px;
+    color: #212529;
+    font-weight: 700;
+}
+
+/* Parágrafo de descrição */
+p {
+    margin-bottom: 25px;
+    color: #495057;
+}
+
+/* Estilização dos campos de input e textarea */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Redimensionamento vertical do textarea */
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Estilização para o checkbox */
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+/* Estilização específica para o range */
+input[type="range"] {
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+/* Label para o input range */
+.range-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #495057;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+/* Efeito de foco nos campos */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #0077b6;
+    box-shadow: 0 0 5px rgba(0, 119, 182, 0.5);
+}
+
+/* Botão de envio com a cor original */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Efeito de hover no botão */
+button:hover {
+    background-color: #023e7d;
+    transform: translateY(-2px);
+}
+
+/* Efeito de clique no botão */
+button:active {
+    background-color: #001f44;
+    transform: translateY(0);
+}
+
+/* Estilização da logo */
+.logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 25px;
+}
+
+
+.texto {
+     color:floralwhite;
+
+
+}

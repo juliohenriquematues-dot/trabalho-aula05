@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Contato Completo</title>
+    <!-- Linka o arquivo CSS externo -->
+    <link rel="stylesheet" href="./assets/styles/forms.css">
+    <!-- Carrega a fonte Inter do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="contact-container">
+        <!-- Logo -->
+        <img src="./assets/images/senac.png" alt="Logo da empresa" class="logo">
+        
+        <!-- Título principal -->
+        <h2 class="texto">Entre em Contato</h2>
+        <!-- Parágrafo de descrição -->
+        <p>Preencha o formulário abaixo para enviar sua mensagem.</p>
+        <!-- Formulário de contato -->
+        <form>
+            <div class="input-group">
+                <input type="text" placeholder="Nome Completo" required>
+            </div>
+            <div class="input-group">
+                <input type="email" placeholder="Seu e-mail" required>
+            </div>
+            <div class="input-group">
+                <input type="tel" placeholder="Seu telefone" required>
+            </div>
+            <div class="input-group">
+                <input type="text" placeholder="Assunto" required>
+            </div>
+            <div class="input-group">
+                <textarea placeholder="Sua mensagem" required></textarea>
+            </div>
+            <div class="input-group">
+                <input type="url" placeholder="URL do seu site (opcional)">
+            </div>
+            <div class="input-group">
+                <input type="date" title="Data preferida para contato">
+            </div>
+            <div class="input-group">
+                <input type="number" placeholder="Código Postal">
+            </div>
+            <div class="input-group" style="text-align: left;">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">Concordo com os termos de serviço.</label>
+            </div>
+            <div class="input-group">
+                <label>Nível de satisfação: <span id="satisfaction-value">5</span></label>
+                <input type="range" id="satisfaction" min="1" max="10" value="5">
+                <div class="range-label">
+                    <span>Muito insatisfeito</span>
+                    <span>Muito satisfeito</span>
+                </div>
+            </div>
+            <div>
+                <a href="./pages/cadstro.html">Voltar</a>
+            </div>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </div>
+    <script>
+        // Obtém o input de range e o span para exibir o valor
+        const satisfactionInput = document.getElementById('satisfaction');
+        const satisfactionValueSpan = document.getElementById('satisfaction-value');
+
+        // Adiciona um evento para atualizar o valor exibido
+        satisfactionInput.addEventListener('input', () => {
+            satisfactionValueSpan.textContent = satisfactionInput.value;
+        });
+    </script>
+</body>
+</html>
